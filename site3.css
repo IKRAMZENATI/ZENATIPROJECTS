@@ -1,0 +1,141 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0a0a23;
+    color: white;
+}
+header{
+    background-color: #081a40;
+    padding: 10px 20px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo img{
+    height: 80px;
+    
+}
+.menu{
+    display: flex;
+    align-items: center;
+    padding: 0px 300px;
+   
+}
+ul{
+    display: flex;
+
+}
+li{
+    list-style: none;
+    margin-top: 8px;
+    margin-left: 100px;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+}
+.hero{
+    height: 80vh;
+    background-image: url('../project1/fcbarcelone.webp');
+    background-position: center;
+    background-size: cover;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    display: flex;
+    position: relative;
+
+}
+.hero::after{
+    content: "";
+    position: absolute;
+    top: 0;left: 0;right: 0;bottom: 0;
+    background: rgba(0,0,0,0.5);
+
+}
+.hero-content{
+    position: relative;
+    z-index: 1;
+
+}
+.hero h1{
+    font-size: 60px;
+    font-weight: bold;
+
+}
+.hero h2{
+    font-size: 25px;
+    margin-top: 10px;
+}
+.categorie{
+    color: #f5b301;
+    font-weight: bold;
+}
+.news{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #0a0a23;
+}
+.card{
+    background: #081a40;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+    overflow: hidden;
+    height: 400px;
+}
+.bernal{
+   
+  object-fit: cover;
+    width: 100%;
+    height: 300px;
+}
+.barca8{
+object-fit: cover;
+ width: 100%;
+    height: 300px;
+
+}
+.lamine{
+    width: 100%;
+    object-fit: cover;
+    height: 300px;
+}
+.card:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+.card h3{
+    font-size: 18px;
+    padding: 15px;
+    margin: 0;
+}
+.card p{
+    font-size: 14px;
+    color: #ccc;
+    padding: 0 15px 15px;
+}
+.footer{
+    background: #081a40;
+    
+}
+
+
+
+.footerdiv{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 200px;
+    margin-top: 200px;
+}
+.barca{
+    height: 80px;
+    width: 150px;
+}
+
